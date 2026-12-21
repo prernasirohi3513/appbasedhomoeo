@@ -1,0 +1,6 @@
+{
+  "name": "Private Case Desk",
+  "description": "Private, local-first case desk for a single practitioner combining clinical homeopathy records with verified Vedic kundli and dasha calculations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
